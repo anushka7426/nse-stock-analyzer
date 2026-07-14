@@ -3,6 +3,13 @@
 Combines quantitative fundamental analysis with NLP summarization of earnings
 call transcripts to screen stocks in the NSE personal vehicle sector.
 
+## Screenshots
+
+![Fundamentals table](screenshots/fundamentals_table.png)
+![Metric comparison](screenshots/metric_comparison.png)
+![Bullish/bearish signals](screenshots/bullish_bearish_signals.png)
+![Earnings call summary](screenshots/earnings_summary.png)
+
 ## What it does
 
 1. **Fundamental scoring** — pulls live data via `yfinance` for each ticker:
