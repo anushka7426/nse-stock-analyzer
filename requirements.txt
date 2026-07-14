@@ -1,0 +1,8 @@
+yfinance
+pandas
+PyMuPDF
+transformers
+streamlit
+matplotlib
+# torch is intentionally not pinned here — install the CPU-only build first:
+# pip install torch --index-url https://download.pytorch.org/whl/cpu
